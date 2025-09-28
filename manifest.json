@@ -1,0 +1,10 @@
+﻿{
+  "Name": "Easy Horse Flute",
+  "Author": "Mystical Asian",
+  "Version": "1.0.0",
+  "Description": "Allows you to bind the Horse Flute item to a key for easier access",
+  "UniqueID": "MysticalAsian.EasyHorseFlute",
+  "EntryDll": "EasyHorseFlute.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": ["Nexus:37939"]
+}
